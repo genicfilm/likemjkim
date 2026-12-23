@@ -1,30 +1,30 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "window": {
-  "start": "2026-09-24",
-  "end": "2026-12-22",
+  "start": "2026-09-25",
+  "end": "2026-12-23",
   "days": 90
  },
  "followers": {
   "tiktok": 17800,
   "youtube": 33700,
-  "instagram": 7226,
-  "total": 58726
+  "instagram": 7241,
+  "total": 58741
  },
  "tiktok": {
-  "n": 72,
-  "views": 2227569,
-  "median": 3334.0,
-  "er_median": 6.16,
+  "n": 71,
+  "views": 2217094,
+  "median": 3314,
+  "er_median": 6.18,
   "over_50k": 8,
   "paid_n": 12,
-  "paid_median": 9265.0,
-  "organic_n": 60,
-  "organic_median": 3067.5,
-  "lift_pct": 202.03748981255094,
-  "paid_save_rate": 1.06,
-  "organic_save_rate": 0.976,
-  "save_ratio": 1.086,
+  "paid_median": 9333.0,
+  "organic_n": 59,
+  "organic_median": 2976,
+  "lift_pct": 213.60887096774195,
+  "paid_save_rate": 1.047,
+  "organic_save_rate": 1.007,
+  "save_ratio": 1.039,
   "paid_ids": [
    "7690425915339230495",
    "7693007095871900958",
@@ -43,26 +43,26 @@
  "youtube": {
   "subs": 33700,
   "shorts_counted": 48,
-  "median": 8901.0
+  "median": 8733.5
  },
  "instagram": {
-  "followers": 7226,
+  "followers": 7241,
   "reels_counted": 24,
-  "median": 4742.5
+  "median": 4795.0
  },
- "typical": 16977.5,
+ "typical": 16842.5,
  "cards": {
   "tt:7697993481683258655:views": 243600,
-  "tt:7690425915339230495:saves": 1812,
-  "tt:7700989188619095326:views": 76700,
-  "ig:DdWrM6AJA7b:views": 1706226,
+  "tt:7690425915339230495:saves": 1821,
+  "tt:7700989188619095326:views": 76800,
+  "ig:DdWrM6AJA7b:views": 1706332,
   "tt:7699474972376435999:views": 770400,
-  "tt:7680553747189091614:saves": 8811,
+  "tt:7680553747189091614:saves": 8819,
   "tt:7680177353418427679:views": 251500,
-  "ig:DcT0TVyylpx:views": 265381,
-  "tt:7679222940566703374:views": 234300,
-  "tt:7680069002927901966:views": 66000,
-  "tt:7686068822884797727:views": 102700
+  "ig:DcT0TVyylpx:views": 265542,
+  "tt:7679222940566703374:views": 234700,
+  "tt:7680069002927901966:views": 66100,
+  "tt:7686068822884797727:views": 102900
  },
  "review": {
   "organic_with_mentions": [
@@ -164,8 +164,8 @@
   "views90": "2.2M",
   "views90.ko": "220만",
   "er": "6.1%",
-  "typical": "16.9K",
-  "typical.ko": "1.69만",
+  "typical": "16.8K",
+  "typical.ko": "1.68만",
   "over50k": "8",
   "yt_subs": "33.7K",
   "yt_subs.ko": "3.37만",
@@ -173,11 +173,11 @@
   "tt_followers.ko": "1.78만",
   "ig_followers": "7.2K",
   "ig_followers.ko": "7,200",
-  "asof": "Dec 22 2026",
-  "asof.ko": "2026년 12월 22일",
-  "win": "Sep 24 – Dec 22",
-  "win.ko": "9월 24일–12월 22일",
-  "tt_n": "72",
+  "asof": "Dec 23 2026",
+  "asof.ko": "2026년 12월 23일",
+  "win": "Sep 25 – Dec 23",
+  "win.ko": "9월 25일–12월 23일",
+  "tt_n": "71",
   "brand_x": "1.3",
   "paid_sr": "1.3%",
   "org_sr": "1%",
@@ -187,8 +187,8 @@
   "tt:7697993481683258655:views.ko": "조회수 24.3만",
   "tt:7690425915339230495:saves": "1.8K saves",
   "tt:7690425915339230495:saves.ko": "저장 1,800회",
-  "tt:7700989188619095326:views": "76.7K views",
-  "tt:7700989188619095326:views.ko": "조회수 7.67만",
+  "tt:7700989188619095326:views": "76.8K views",
+  "tt:7700989188619095326:views.ko": "조회수 7.68만",
   "ig:DdWrM6AJA7b:views": "1.7M views",
   "ig:DdWrM6AJA7b:views.ko": "조회수 170만",
   "tt:7699474972376435999:views": "770K views",
@@ -201,8 +201,8 @@
   "ig:DcT0TVyylpx:views.ko": "조회수 26.5만",
   "tt:7679222940566703374:views": "234K views",
   "tt:7679222940566703374:views.ko": "조회수 23.4만",
-  "tt:7680069002927901966:views": "66K views",
-  "tt:7680069002927901966:views.ko": "조회수 6.6만",
+  "tt:7680069002927901966:views": "66.1K views",
+  "tt:7680069002927901966:views.ko": "조회수 6.61만",
   "tt:7686068822884797727:views": "102K views",
   "tt:7686068822884797727:views.ko": "조회수 10.2만",
   "desc": "MJ Kim (@likemjkim) is a Korea-based K-beauty & lifestyle creator making English videos on TikTok, YouTube & Instagram. 2.2M TikTok views in 90 days.",
@@ -231,6 +231,6 @@
    "top_country": "India 46.2%"
   }
  },
- "fetched_at": "2026-12-22T09:15:01-08:00",
+ "fetched_at": "2026-12-23T09:15:01-08:00",
  "source": "public counts: TikTok profile page + yt-dlp listing; YouTube /shorts via yt-dlp; Instagram Graph API business_discovery (public data)"
 }
