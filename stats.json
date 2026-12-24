@@ -1,30 +1,30 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "window": {
-  "start": "2026-09-25",
-  "end": "2026-12-23",
+  "start": "2026-09-26",
+  "end": "2026-12-24",
   "days": 90
  },
  "followers": {
   "tiktok": 17800,
   "youtube": 33700,
-  "instagram": 7241,
-  "total": 58741
+  "instagram": 7253,
+  "total": 58753
  },
  "tiktok": {
-  "n": 71,
-  "views": 2217094,
-  "median": 3314,
-  "er_median": 6.18,
+  "n": 70,
+  "views": 2227265,
+  "median": 3252.0,
+  "er_median": 6.25,
   "over_50k": 8,
   "paid_n": 12,
-  "paid_median": 9333.0,
-  "organic_n": 59,
-  "organic_median": 2976,
-  "lift_pct": 213.60887096774195,
-  "paid_save_rate": 1.047,
-  "organic_save_rate": 1.007,
-  "save_ratio": 1.039,
+  "paid_median": 10281.0,
+  "organic_n": 58,
+  "organic_median": 2952.5,
+  "lift_pct": 248.21337849280272,
+  "paid_save_rate": 1.071,
+  "organic_save_rate": 0.959,
+  "save_ratio": 1.116,
   "paid_ids": [
    "7690425915339230495",
    "7693007095871900958",
@@ -43,26 +43,26 @@
  "youtube": {
   "subs": 33700,
   "shorts_counted": 48,
-  "median": 8733.5
+  "median": 8736.0
  },
  "instagram": {
-  "followers": 7241,
+  "followers": 7253,
   "reels_counted": 24,
-  "median": 4795.0
+  "median": 4835.5
  },
- "typical": 16842.5,
+ "typical": 16823.5,
  "cards": {
   "tt:7697993481683258655:views": 243600,
-  "tt:7690425915339230495:saves": 1821,
+  "tt:7690425915339230495:saves": 1827,
   "tt:7700989188619095326:views": 76800,
-  "ig:DdWrM6AJA7b:views": 1706332,
-  "tt:7699474972376435999:views": 770400,
-  "tt:7680553747189091614:saves": 8819,
+  "ig:DdWrM6AJA7b:views": 1706436,
+  "tt:7699474972376435999:views": 770600,
+  "tt:7680553747189091614:saves": 8829,
   "tt:7680177353418427679:views": 251500,
-  "ig:DcT0TVyylpx:views": 265542,
-  "tt:7679222940566703374:views": 234700,
+  "ig:DcT0TVyylpx:views": 265712,
+  "tt:7679222940566703374:views": 235000,
   "tt:7680069002927901966:views": 66100,
-  "tt:7686068822884797727:views": 102900
+  "tt:7686068822884797727:views": 103100
  },
  "review": {
   "organic_with_mentions": [
@@ -163,7 +163,7 @@
   "followers_total.ko": "5.87만",
   "views90": "2.2M",
   "views90.ko": "220만",
-  "er": "6.1%",
+  "er": "6.2%",
   "typical": "16.8K",
   "typical.ko": "1.68만",
   "over50k": "8",
@@ -173,11 +173,11 @@
   "tt_followers.ko": "1.78만",
   "ig_followers": "7.2K",
   "ig_followers.ko": "7,200",
-  "asof": "Dec 23 2026",
-  "asof.ko": "2026년 12월 23일",
-  "win": "Sep 25 – Dec 23",
-  "win.ko": "9월 25일–12월 23일",
-  "tt_n": "71",
+  "asof": "Dec 24 2026",
+  "asof.ko": "2026년 12월 24일",
+  "win": "Sep 26 – Dec 24",
+  "win.ko": "9월 26일–12월 24일",
+  "tt_n": "70",
   "brand_x": "1.3",
   "paid_sr": "1.3%",
   "org_sr": "1%",
@@ -199,12 +199,12 @@
   "tt:7680177353418427679:views.ko": "조회수 25.1만",
   "ig:DcT0TVyylpx:views": "265K views",
   "ig:DcT0TVyylpx:views.ko": "조회수 26.5만",
-  "tt:7679222940566703374:views": "234K views",
-  "tt:7679222940566703374:views.ko": "조회수 23.4만",
+  "tt:7679222940566703374:views": "235K views",
+  "tt:7679222940566703374:views.ko": "조회수 23.5만",
   "tt:7680069002927901966:views": "66.1K views",
   "tt:7680069002927901966:views.ko": "조회수 6.61만",
-  "tt:7686068822884797727:views": "102K views",
-  "tt:7686068822884797727:views.ko": "조회수 10.2만",
+  "tt:7686068822884797727:views": "103K views",
+  "tt:7686068822884797727:views.ko": "조회수 10.3만",
   "desc": "MJ Kim (@likemjkim) is a Korea-based K-beauty & lifestyle creator making English videos on TikTok, YouTube & Instagram. 2.2M TikTok views in 90 days.",
   "og_desc": "Korea-based K-beauty & lifestyle creator. English-language videos on TikTok, YouTube & Instagram. Media kit, Dec 2026."
  },
@@ -231,6 +231,6 @@
    "top_country": "India 46.2%"
   }
  },
- "fetched_at": "2026-12-23T09:15:01-08:00",
+ "fetched_at": "2026-12-24T09:15:01-08:00",
  "source": "public counts: TikTok profile page + yt-dlp listing; YouTube /shorts via yt-dlp; Instagram Graph API business_discovery (public data)"
 }
