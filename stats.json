@@ -1,32 +1,31 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "window": {
-  "start": "2026-09-27",
-  "end": "2026-12-25",
+  "start": "2026-09-28",
+  "end": "2026-12-26",
   "days": 90
  },
  "followers": {
   "tiktok": 17800,
-  "youtube": 33700,
-  "instagram": 7269,
-  "total": 58769
+  "youtube": 33800,
+  "instagram": 7278,
+  "total": 58878
  },
  "tiktok": {
-  "n": 71,
-  "views": 2240596,
-  "median": 3176,
-  "er_median": 6.38,
-  "over_50k": 8,
-  "paid_n": 13,
-  "paid_median": 7285,
+  "n": 70,
+  "views": 2122218,
+  "median": 3117.5,
+  "er_median": 6.45,
+  "over_50k": 7,
+  "paid_n": 12,
+  "paid_median": 6687.0,
   "organic_n": 58,
-  "organic_median": 2975.5,
-  "lift_pct": 144.8328012098807,
-  "paid_save_rate": 1.099,
-  "organic_save_rate": 0.986,
-  "save_ratio": 1.115,
+  "organic_median": 2995.0,
+  "lift_pct": 123.27212020033387,
+  "paid_save_rate": 1.078,
+  "organic_save_rate": 0.982,
+  "save_ratio": 1.098,
   "paid_ids": [
-   "7690425915339230495",
    "7693007095871900958",
    "7694258473701313822",
    "7697993481683258655",
@@ -42,28 +41,28 @@
   ]
  },
  "youtube": {
-  "subs": 33700,
+  "subs": 33800,
   "shorts_counted": 48,
-  "median": 8740.5
+  "median": 8741.0
  },
  "instagram": {
-  "followers": 7269,
+  "followers": 7278,
   "reels_counted": 24,
-  "median": 4243.0
+  "median": 4256.5
  },
- "typical": 16159.5,
+ "typical": 16115.0,
  "cards": {
   "tt:7697993481683258655:views": 243600,
-  "tt:7690425915339230495:saves": 1834,
+  "tt:7690425915339230495:saves": 1843,
   "tt:7700989188619095326:views": 76900,
-  "ig:DdWrM6AJA7b:views": 1706560,
+  "ig:DdWrM6AJA7b:views": 1706690,
   "tt:7699474972376435999:views": 770800,
-  "tt:7680553747189091614:saves": 8838,
+  "tt:7680553747189091614:saves": 8853,
   "tt:7680177353418427679:views": 251500,
-  "ig:DcT0TVyylpx:views": 265865,
-  "tt:7679222940566703374:views": 235300,
-  "tt:7680069002927901966:views": 66200,
-  "tt:7686068822884797727:views": 103300
+  "ig:DcT0TVyylpx:views": 266038,
+  "tt:7679222940566703374:views": 235700,
+  "tt:7680069002927901966:views": 66300,
+  "tt:7686068822884797727:views": 103600
  },
  "review": {
   "organic_with_mentions": [
@@ -160,25 +159,25 @@
  "values": {
   "kit_month": "Dec 2026",
   "kit_month.ko": "2026년 12월",
-  "followers_total": "58.7K",
-  "followers_total.ko": "5.87만",
-  "views90": "2.2M",
-  "views90.ko": "220만",
-  "er": "6.3%",
+  "followers_total": "58.8K",
+  "followers_total.ko": "5.88만",
+  "views90": "2.1M",
+  "views90.ko": "210만",
+  "er": "6.4%",
   "typical": "16.1K",
   "typical.ko": "1.61만",
-  "over50k": "8",
-  "yt_subs": "33.7K",
-  "yt_subs.ko": "3.37만",
+  "over50k": "7",
+  "yt_subs": "33.8K",
+  "yt_subs.ko": "3.38만",
   "tt_followers": "17.8K",
   "tt_followers.ko": "1.78만",
   "ig_followers": "7.2K",
   "ig_followers.ko": "7,200",
-  "asof": "Dec 25 2026",
-  "asof.ko": "2026년 12월 25일",
-  "win": "Sep 27 – Dec 25",
-  "win.ko": "9월 27일–12월 25일",
-  "tt_n": "71",
+  "asof": "Dec 26 2026",
+  "asof.ko": "2026년 12월 26일",
+  "win": "Sep 28 – Dec 26",
+  "win.ko": "9월 28일–12월 26일",
+  "tt_n": "70",
   "brand_x": "1.3",
   "paid_sr": "1.3%",
   "org_sr": "1%",
@@ -198,15 +197,15 @@
   "tt:7680553747189091614:saves.ko": "저장 8,800회",
   "tt:7680177353418427679:views": "251K views",
   "tt:7680177353418427679:views.ko": "조회수 25.1만",
-  "ig:DcT0TVyylpx:views": "265K views",
-  "ig:DcT0TVyylpx:views.ko": "조회수 26.5만",
+  "ig:DcT0TVyylpx:views": "266K views",
+  "ig:DcT0TVyylpx:views.ko": "조회수 26.6만",
   "tt:7679222940566703374:views": "235K views",
   "tt:7679222940566703374:views.ko": "조회수 23.5만",
-  "tt:7680069002927901966:views": "66.2K views",
-  "tt:7680069002927901966:views.ko": "조회수 6.62만",
+  "tt:7680069002927901966:views": "66.3K views",
+  "tt:7680069002927901966:views.ko": "조회수 6.63만",
   "tt:7686068822884797727:views": "103K views",
   "tt:7686068822884797727:views.ko": "조회수 10.3만",
-  "desc": "MJ Kim (@likemjkim) is a Korea-based K-beauty & lifestyle creator making English videos on TikTok, YouTube & Instagram. 2.2M TikTok views in 90 days.",
+  "desc": "MJ Kim (@likemjkim) is a Korea-based K-beauty & lifestyle creator making English videos on TikTok, YouTube & Instagram. 2.1M TikTok views in 90 days.",
   "og_desc": "Korea-based K-beauty & lifestyle creator. English-language videos on TikTok, YouTube & Instagram. Media kit, Dec 2026."
  },
  "held": [
@@ -232,6 +231,6 @@
    "top_country": "India 46.2%"
   }
  },
- "fetched_at": "2026-12-25T09:15:01-08:00",
+ "fetched_at": "2026-12-26T09:15:01-08:00",
  "source": "public counts: TikTok profile page + yt-dlp listing; YouTube /shorts via yt-dlp; Instagram Graph API business_discovery (public data)"
 }
