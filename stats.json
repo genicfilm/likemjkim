@@ -1,30 +1,30 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "window": {
-  "start": "2026-09-28",
-  "end": "2026-12-26",
+  "start": "2026-09-29",
+  "end": "2026-12-27",
   "days": 90
  },
  "followers": {
   "tiktok": 17800,
   "youtube": 33800,
-  "instagram": 7278,
-  "total": 58878
+  "instagram": 7280,
+  "total": 58880
  },
  "tiktok": {
-  "n": 70,
-  "views": 2122218,
-  "median": 3117.5,
-  "er_median": 6.45,
+  "n": 69,
+  "views": 2115787,
+  "median": 3091,
+  "er_median": 6.35,
   "over_50k": 7,
   "paid_n": 12,
-  "paid_median": 6687.0,
-  "organic_n": 58,
-  "organic_median": 2995.0,
-  "lift_pct": 123.27212020033387,
-  "paid_save_rate": 1.078,
-  "organic_save_rate": 0.982,
-  "save_ratio": 1.098,
+  "paid_median": 6996.0,
+  "organic_n": 57,
+  "organic_median": 2939,
+  "lift_pct": 138.04014971078598,
+  "paid_save_rate": 1.053,
+  "organic_save_rate": 0.954,
+  "save_ratio": 1.103,
   "paid_ids": [
    "7693007095871900958",
    "7694258473701313822",
@@ -43,26 +43,26 @@
  "youtube": {
   "subs": 33800,
   "shorts_counted": 48,
-  "median": 8741.0
+  "median": 8743.5
  },
  "instagram": {
-  "followers": 7278,
+  "followers": 7280,
   "reels_counted": 24,
-  "median": 4256.5
+  "median": 4263.0
  },
- "typical": 16115.0,
+ "typical": 16097.5,
  "cards": {
   "tt:7697993481683258655:views": 243600,
-  "tt:7690425915339230495:saves": 1843,
-  "tt:7700989188619095326:views": 76900,
-  "ig:DdWrM6AJA7b:views": 1706690,
-  "tt:7699474972376435999:views": 770800,
-  "tt:7680553747189091614:saves": 8853,
+  "tt:7690425915339230495:saves": 1856,
+  "tt:7700989188619095326:views": 77000,
+  "ig:DdWrM6AJA7b:views": 1706821,
+  "tt:7699474972376435999:views": 770900,
+  "tt:7680553747189091614:saves": 8874,
   "tt:7680177353418427679:views": 251500,
-  "ig:DcT0TVyylpx:views": 266038,
-  "tt:7679222940566703374:views": 235700,
+  "ig:DcT0TVyylpx:views": 266197,
+  "tt:7679222940566703374:views": 236100,
   "tt:7680069002927901966:views": 66300,
-  "tt:7686068822884797727:views": 103600
+  "tt:7686068822884797727:views": 103800
  },
  "review": {
   "organic_with_mentions": [
@@ -163,9 +163,9 @@
   "followers_total.ko": "5.88만",
   "views90": "2.1M",
   "views90.ko": "210만",
-  "er": "6.4%",
-  "typical": "16.1K",
-  "typical.ko": "1.61만",
+  "er": "6.3%",
+  "typical": "16K",
+  "typical.ko": "1.6만",
   "over50k": "7",
   "yt_subs": "33.8K",
   "yt_subs.ko": "3.38만",
@@ -173,11 +173,11 @@
   "tt_followers.ko": "1.78만",
   "ig_followers": "7.2K",
   "ig_followers.ko": "7,200",
-  "asof": "Dec 26 2026",
-  "asof.ko": "2026년 12월 26일",
-  "win": "Sep 28 – Dec 26",
-  "win.ko": "9월 28일–12월 26일",
-  "tt_n": "70",
+  "asof": "Dec 27 2026",
+  "asof.ko": "2026년 12월 27일",
+  "win": "Sep 29 – Dec 27",
+  "win.ko": "9월 29일–12월 27일",
+  "tt_n": "69",
   "brand_x": "1.3",
   "paid_sr": "1.3%",
   "org_sr": "1%",
@@ -187,8 +187,8 @@
   "tt:7697993481683258655:views.ko": "조회수 24.3만",
   "tt:7690425915339230495:saves": "1.8K saves",
   "tt:7690425915339230495:saves.ko": "저장 1,800회",
-  "tt:7700989188619095326:views": "76.9K views",
-  "tt:7700989188619095326:views.ko": "조회수 7.69만",
+  "tt:7700989188619095326:views": "77K views",
+  "tt:7700989188619095326:views.ko": "조회수 7.7만",
   "ig:DdWrM6AJA7b:views": "1.7M views",
   "ig:DdWrM6AJA7b:views.ko": "조회수 170만",
   "tt:7699474972376435999:views": "770K views",
@@ -199,8 +199,8 @@
   "tt:7680177353418427679:views.ko": "조회수 25.1만",
   "ig:DcT0TVyylpx:views": "266K views",
   "ig:DcT0TVyylpx:views.ko": "조회수 26.6만",
-  "tt:7679222940566703374:views": "235K views",
-  "tt:7679222940566703374:views.ko": "조회수 23.5만",
+  "tt:7679222940566703374:views": "236K views",
+  "tt:7679222940566703374:views.ko": "조회수 23.6만",
   "tt:7680069002927901966:views": "66.3K views",
   "tt:7680069002927901966:views.ko": "조회수 6.63만",
   "tt:7686068822884797727:views": "103K views",
@@ -231,6 +231,6 @@
    "top_country": "India 46.2%"
   }
  },
- "fetched_at": "2026-12-26T09:15:01-08:00",
+ "fetched_at": "2026-12-27T09:15:02-08:00",
  "source": "public counts: TikTok profile page + yt-dlp listing; YouTube /shorts via yt-dlp; Instagram Graph API business_discovery (public data)"
 }
