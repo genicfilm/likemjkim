@@ -1,30 +1,30 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "window": {
-  "start": "2026-09-29",
-  "end": "2026-12-27",
+  "start": "2026-09-30",
+  "end": "2026-12-28",
   "days": 90
  },
  "followers": {
   "tiktok": 17800,
   "youtube": 33800,
-  "instagram": 7280,
-  "total": 58880
+  "instagram": 7304,
+  "total": 58904
  },
  "tiktok": {
-  "n": 69,
-  "views": 2115787,
-  "median": 3091,
-  "er_median": 6.35,
+  "n": 70,
+  "views": 2129702,
+  "median": 3034.5,
+  "er_median": 6.44,
   "over_50k": 7,
   "paid_n": 12,
-  "paid_median": 6996.0,
-  "organic_n": 57,
-  "organic_median": 2939,
-  "lift_pct": 138.04014971078598,
-  "paid_save_rate": 1.053,
-  "organic_save_rate": 0.954,
-  "save_ratio": 1.103,
+  "paid_median": 7306.0,
+  "organic_n": 58,
+  "organic_median": 2745.5,
+  "lift_pct": 166.10817701693682,
+  "paid_save_rate": 1.02,
+  "organic_save_rate": 0.976,
+  "save_ratio": 1.045,
   "paid_ids": [
    "7693007095871900958",
    "7694258473701313822",
@@ -43,26 +43,26 @@
  "youtube": {
   "subs": 33800,
   "shorts_counted": 48,
-  "median": 8743.5
+  "median": 8749.5
  },
  "instagram": {
-  "followers": 7280,
+  "followers": 7304,
   "reels_counted": 24,
-  "median": 4263.0
+  "median": 4931.0
  },
- "typical": 16097.5,
+ "typical": 16715.0,
  "cards": {
   "tt:7697993481683258655:views": 243600,
-  "tt:7690425915339230495:saves": 1856,
+  "tt:7690425915339230495:saves": 1861,
   "tt:7700989188619095326:views": 77000,
-  "ig:DdWrM6AJA7b:views": 1706821,
-  "tt:7699474972376435999:views": 770900,
-  "tt:7680553747189091614:saves": 8874,
-  "tt:7680177353418427679:views": 251500,
-  "ig:DcT0TVyylpx:views": 266197,
-  "tt:7679222940566703374:views": 236100,
-  "tt:7680069002927901966:views": 66300,
-  "tt:7686068822884797727:views": 103800
+  "ig:DdWrM6AJA7b:views": 1706970,
+  "tt:7699474972376435999:views": 771000,
+  "tt:7680553747189091614:saves": 8890,
+  "tt:7680177353418427679:views": 251600,
+  "ig:DcT0TVyylpx:views": 266380,
+  "tt:7679222940566703374:views": 236500,
+  "tt:7680069002927901966:views": 66400,
+  "tt:7686068822884797727:views": 104100
  },
  "review": {
   "organic_with_mentions": [
@@ -159,25 +159,25 @@
  "values": {
   "kit_month": "Dec 2026",
   "kit_month.ko": "2026년 12월",
-  "followers_total": "58.8K",
-  "followers_total.ko": "5.88만",
+  "followers_total": "58.9K",
+  "followers_total.ko": "5.89만",
   "views90": "2.1M",
   "views90.ko": "210만",
-  "er": "6.3%",
-  "typical": "16K",
-  "typical.ko": "1.6만",
+  "er": "6.4%",
+  "typical": "16.7K",
+  "typical.ko": "1.67만",
   "over50k": "7",
   "yt_subs": "33.8K",
   "yt_subs.ko": "3.38만",
   "tt_followers": "17.8K",
   "tt_followers.ko": "1.78만",
-  "ig_followers": "7.2K",
-  "ig_followers.ko": "7,200",
-  "asof": "Dec 27 2026",
-  "asof.ko": "2026년 12월 27일",
-  "win": "Sep 29 – Dec 27",
-  "win.ko": "9월 29일–12월 27일",
-  "tt_n": "69",
+  "ig_followers": "7.3K",
+  "ig_followers.ko": "7,300",
+  "asof": "Dec 28 2026",
+  "asof.ko": "2026년 12월 28일",
+  "win": "Sep 30 – Dec 28",
+  "win.ko": "9월 30일–12월 28일",
+  "tt_n": "70",
   "brand_x": "1.3",
   "paid_sr": "1.3%",
   "org_sr": "1%",
@@ -191,8 +191,8 @@
   "tt:7700989188619095326:views.ko": "조회수 7.7만",
   "ig:DdWrM6AJA7b:views": "1.7M views",
   "ig:DdWrM6AJA7b:views.ko": "조회수 170만",
-  "tt:7699474972376435999:views": "770K views",
-  "tt:7699474972376435999:views.ko": "조회수 77만",
+  "tt:7699474972376435999:views": "771K views",
+  "tt:7699474972376435999:views.ko": "조회수 77.1만",
   "tt:7680553747189091614:saves": "8.8K saves",
   "tt:7680553747189091614:saves.ko": "저장 8,800회",
   "tt:7680177353418427679:views": "251K views",
@@ -201,10 +201,10 @@
   "ig:DcT0TVyylpx:views.ko": "조회수 26.6만",
   "tt:7679222940566703374:views": "236K views",
   "tt:7679222940566703374:views.ko": "조회수 23.6만",
-  "tt:7680069002927901966:views": "66.3K views",
-  "tt:7680069002927901966:views.ko": "조회수 6.63만",
-  "tt:7686068822884797727:views": "103K views",
-  "tt:7686068822884797727:views.ko": "조회수 10.3만",
+  "tt:7680069002927901966:views": "66.4K views",
+  "tt:7680069002927901966:views.ko": "조회수 6.64만",
+  "tt:7686068822884797727:views": "104K views",
+  "tt:7686068822884797727:views.ko": "조회수 10.4만",
   "desc": "MJ Kim (@likemjkim) is a Korea-based K-beauty & lifestyle creator making English videos on TikTok, YouTube & Instagram. 2.1M TikTok views in 90 days.",
   "og_desc": "Korea-based K-beauty & lifestyle creator. English-language videos on TikTok, YouTube & Instagram. Media kit, Dec 2026."
  },
@@ -231,6 +231,6 @@
    "top_country": "India 46.2%"
   }
  },
- "fetched_at": "2026-12-27T09:15:02-08:00",
+ "fetched_at": "2026-12-28T09:15:01-08:00",
  "source": "public counts: TikTok profile page + yt-dlp listing; YouTube /shorts via yt-dlp; Instagram Graph API business_discovery (public data)"
 }
