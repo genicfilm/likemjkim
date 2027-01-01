@@ -1,30 +1,30 @@
 {
- "as_of": "2026-12-31",
+ "as_of": "2027-01-01",
  "window": {
-  "start": "2026-10-03",
-  "end": "2026-12-31",
+  "start": "2026-10-04",
+  "end": "2027-01-01",
   "days": 90
  },
  "followers": {
   "tiktok": 17800,
   "youtube": 34000,
-  "instagram": 7368,
-  "total": 59168
+  "instagram": 7391,
+  "total": 59191
  },
  "tiktok": {
   "n": 69,
-  "views": 2089763,
-  "median": 2391,
+  "views": 2100172,
+  "median": 2404,
   "er_median": 6.77,
   "over_50k": 6,
   "paid_n": 12,
-  "paid_median": 7947.5,
+  "paid_median": 8220.0,
   "organic_n": 57,
-  "organic_median": 2140,
-  "lift_pct": 271.3785046728972,
-  "paid_save_rate": 0.835,
-  "organic_save_rate": 0.917,
-  "save_ratio": 0.911,
+  "organic_median": 2141,
+  "lift_pct": 283.93274170948155,
+  "paid_save_rate": 0.827,
+  "organic_save_rate": 0.924,
+  "save_ratio": 0.895,
   "paid_ids": [
    "7693007095871900958",
    "7694258473701313822",
@@ -43,26 +43,26 @@
  "youtube": {
   "subs": 34000,
   "shorts_counted": 48,
-  "median": 8766.0
+  "median": 8612.5
  },
  "instagram": {
-  "followers": 7368,
+  "followers": 7391,
   "reels_counted": 24,
-  "median": 4997.5
+  "median": 5021.5
  },
- "typical": 16154.5,
+ "typical": 16038.0,
  "cards": {
   "tt:7697993481683258655:views": 243600,
-  "tt:7690425915339230495:saves": 1901,
+  "tt:7690425915339230495:saves": 1909,
   "tt:7700989188619095326:views": 77100,
-  "ig:DdWrM6AJA7b:views": 1707382,
-  "tt:7699474972376435999:views": 771300,
-  "tt:7680553747189091614:saves": 8922,
+  "ig:DdWrM6AJA7b:views": 1707530,
+  "tt:7699474972376435999:views": 771400,
+  "tt:7680553747189091614:saves": 8932,
   "tt:7680177353418427679:views": 251500,
-  "ig:DcT0TVyylpx:views": 267040,
-  "tt:7679222940566703374:views": 237500,
-  "tt:7680069002927901966:views": 66500,
-  "tt:7686068822884797727:views": 104700
+  "ig:DcT0TVyylpx:views": 267249,
+  "tt:7679222940566703374:views": 237800,
+  "tt:7680069002927901966:views": 66600,
+  "tt:7686068822884797727:views": 104800
  },
  "review": {
   "organic_with_mentions": [
@@ -157,15 +157,15 @@
   ]
  },
  "values": {
-  "kit_month": "Dec 2026",
-  "kit_month.ko": "2026년 12월",
+  "kit_month": "Jan 2027",
+  "kit_month.ko": "2027년 1월",
   "followers_total": "59.1K",
   "followers_total.ko": "5.91만",
-  "views90": "2M",
-  "views90.ko": "200만",
+  "views90": "2.1M",
+  "views90.ko": "210만",
   "er": "6.7%",
-  "typical": "16.1K",
-  "typical.ko": "1.61만",
+  "typical": "16K",
+  "typical.ko": "1.6만",
   "over50k": "6",
   "yt_subs": "34K",
   "yt_subs.ko": "3.4만",
@@ -173,10 +173,10 @@
   "tt_followers.ko": "1.78만",
   "ig_followers": "7.3K",
   "ig_followers.ko": "7,300",
-  "asof": "Dec 31 2026",
-  "asof.ko": "2026년 12월 31일",
-  "win": "Oct 3 – Dec 31",
-  "win.ko": "10월 3일–12월 31일",
+  "asof": "Jan 1 2027",
+  "asof.ko": "2027년 1월 1일",
+  "win": "Oct 4 – Jan 1",
+  "win.ko": "10월 4일–1월 1일",
   "tt_n": "69",
   "brand_x": "1.3",
   "paid_sr": "1.3%",
@@ -201,12 +201,12 @@
   "ig:DcT0TVyylpx:views.ko": "조회수 26.7만",
   "tt:7679222940566703374:views": "237K views",
   "tt:7679222940566703374:views.ko": "조회수 23.7만",
-  "tt:7680069002927901966:views": "66.5K views",
-  "tt:7680069002927901966:views.ko": "조회수 6.65만",
+  "tt:7680069002927901966:views": "66.6K views",
+  "tt:7680069002927901966:views.ko": "조회수 6.66만",
   "tt:7686068822884797727:views": "104K views",
   "tt:7686068822884797727:views.ko": "조회수 10.4만",
-  "desc": "MJ Kim (@likemjkim) is a Korea-based K-beauty & lifestyle creator making English videos on TikTok, YouTube & Instagram. 2M TikTok views in 90 days.",
-  "og_desc": "Korea-based K-beauty & lifestyle creator. English-language videos on TikTok, YouTube & Instagram. Media kit, Dec 2026."
+  "desc": "MJ Kim (@likemjkim) is a Korea-based K-beauty & lifestyle creator making English videos on TikTok, YouTube & Instagram. 2.1M TikTok views in 90 days.",
+  "og_desc": "Korea-based K-beauty & lifestyle creator. English-language videos on TikTok, YouTube & Instagram. Media kit, Jan 2027."
  },
  "held": [
   "brand"
@@ -231,6 +231,6 @@
    "top_country": "India 46.2%"
   }
  },
- "fetched_at": "2026-12-31T09:15:01-08:00",
+ "fetched_at": "2027-01-01T09:15:01-08:00",
  "source": "public counts: TikTok profile page + yt-dlp listing; YouTube /shorts via yt-dlp; Instagram Graph API business_discovery (public data)"
 }
